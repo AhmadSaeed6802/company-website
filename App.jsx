@@ -867,7 +867,7 @@ export default function CompanyWebsite() {
               </div>
               <div className="contact-item">
                 <div className="contact-icon">📱</div>
-                <div className="contact-text">+92 300 1234567</div>
+                <div className="contact-text">+92 301 0550460</div>
               </div>
               <div className="contact-item">
                 <div className="contact-icon">📍</div>
@@ -988,7 +988,7 @@ export default function CompanyWebsite() {
       </footer>
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/923001234567?text=Hello!%20I'm%20interested%20in%20your%20services."
+        href="https://wa.me/923010550460?text=Hello!%20I'm%20interested%20in%20your%20services."
         target="_blank"
         rel="noopener noreferrer"
         className="whatsapp-float"
